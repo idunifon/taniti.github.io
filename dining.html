@@ -34,6 +34,49 @@
         <li><strong>Restaurants:</strong> Taniti currently has 10 restaurants: five serve mostly local fish and rice, three serve American-style meals, and two serve Pan-Asian cuisine.</li>
         <li><strong>Grocery Stores:</strong> Taniti has two supermarkets, two smaller grocery stores, and one convenience store that is open 24 hours a day.</li>
       </ul>
+      <section class="booking-card" aria-labelledby="dining-booking-title">
+        <h2 id="dining-booking-title">Reserve a Table</h2>
+        <form class="booking-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="dining-name">Full Name</label>
+              <input type="text" id="dining-name" name="guest-name" placeholder="Jane Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="dining-email">Email Address</label>
+              <input type="email" id="dining-email" name="guest-email" placeholder="jane@example.com" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="dining-type">Cuisine / Restaurant Type</label>
+            <select id="dining-type" name="dining-type" required>
+              <option value="Local Fish & Rice Restaurant">Local Fish &amp; Rice Restaurant</option>
+              <option value="American-Style Restaurant">American-Style Restaurant</option>
+              <option value="Pan-Asian Restaurant">Pan-Asian Restaurant</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="dining-date">Date</label>
+              <input type="date" id="dining-date" name="date" required />
+            </div>
+            <div class="form-group">
+              <label for="dining-time">Time</label>
+              <input type="time" id="dining-time" name="time" value="19:00" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="dining-guests">Party Size</label>
+            <input type="number" id="dining-guests" name="guests" min="1" max="12" value="2" required />
+          </div>
+
+          <button type="submit" class="booking-btn">Book Table</button>
+          <div class="booking-confirmation" role="status" aria-live="polite"></div>
+        </form>
+      </section>
     </main>
     <aside>
   <img src="https://images.unsplash.com/photo-1559128010-7c1ad6e1b6a5?q=80&w=1773&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="island">
