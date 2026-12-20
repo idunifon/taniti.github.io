@@ -123,4 +123,28 @@ document.addEventListener("DOMContentLoaded", () => {
       resultsBox.style.display = "none";
     }
   });
+  // Mock booking form handler
+  const bookingForms = document.querySelectorAll(".booking-form");
+
+  bookingForms.forEach((form) => {
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+
+      const card = form.closest(".booking-card");
+      const confirmation = card.querySelector(".booking-confirmation");
+      const nameInput = form.querySelector('input[name="guest-name"]');
+      const dateInput = form.querySelector('input[type="date"]');
+      const guestsInput = form.querySelector('input[type="number"]');
+      const typeInput = form.querySelector("select");
+
+      const guestName = nameInput ? nameInput.value.trim() : "Guest";
+      const bookingDate = dateInput ? dateInput.value : "your selected date";
+      const guestCount = guestsInput ? guestsInput.value : "1";
+      const selection = typeInput ? typeInput.value : "reservation";
+
+      confirmation.textContent = `Thank you, ${guestName}! Your mock booking request for ${selection} on ${bookingDate} (${guestCount} guest${guestCount === "1" ? "" : "s"}) has been received. No real charge was made.`;
+      confirmation.style.display = "block";
+      form.reset();
+    });
+  });
 });
