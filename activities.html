@@ -36,6 +36,49 @@
         <li>Hikes in the rainforest</li>
         <li>Visits to Taniti’s active volcano</li>
       </ul>
+      <section class="booking-card" aria-labelledby="activity-booking-title">
+        <h2 id="activity-booking-title">Book an Activity</h2>
+        <form class="booking-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="activity-name">Full Name</label>
+              <input type="text" id="activity-name" name="guest-name" placeholder="Jane Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="activity-email">Email Address</label>
+              <input type="email" id="activity-email" name="guest-email" placeholder="jane@example.com" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="activity-type">Select Activity</label>
+            <select id="activity-type" name="activity-type" required>
+              <option value="Boat or Bus Island Tour">Boat or Bus Island Tour</option>
+              <option value="Rainforest Hike">Rainforest Hike</option>
+              <option value="Active Volcano Visit">Active Volcano Visit</option>
+              <option value="Chartered Fishing Tour">Chartered Fishing Tour</option>
+              <option value="Snorkeling">Snorkeling</option>
+              <option value="Rainforest Ziplining">Rainforest Ziplining</option>
+              <option value="Helicopter Ride">Helicopter Ride</option>
+              <option value="Local History Museum">Local History Museum</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="activity-date">Preferred Date</label>
+              <input type="date" id="activity-date" name="date" required />
+            </div>
+            <div class="form-group">
+              <label for="activity-guests">Participants</label>
+              <input type="number" id="activity-guests" name="guests" min="1" max="15" value="2" required />
+            </div>
+          </div>
+
+          <button type="submit" class="booking-btn">Reserve Activity</button>
+          <div class="booking-confirmation" role="status" aria-live="polite"></div>
+        </form>
+      </section>
     </main>
     <aside>
   <img src="https://images.unsplash.com/photo-1559128010-7c1ad6e1b6a5?q=80&w=1773&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="island">
